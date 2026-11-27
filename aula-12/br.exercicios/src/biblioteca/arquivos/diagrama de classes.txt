@@ -1,0 +1,82 @@
+classDiagram
+    class Emprestavel {
+        <<interface>>
+        +emprestar() void
+        +devolver() void
+        +estaDisponivel() boolean
+    }
+
+    class ItemAcervo {
+        <<abstract>>
+        #String codigo
+        #String titulo
+        #int ano
+        #boolean disponivel
+        +descricao()* String
+        +emprestar() void
+        +devolver() void
+        +estaDisponivel() boolean
+    }
+
+    class Livro {
+        -String autor
+        -int paginas
+        +descricao() String
+    }
+
+    class Revista {
+        -int edicao
+        +descricao() String
+    }
+
+    class ObraDeReferencia {
+        -String localConsulta
+        +descricao() String
+        +emprestar() void
+    }
+
+    class TipoUsuario {
+        <<enumeration>>
+        ALUNO
+        PROFESSOR
+        VISITANTE
+        +getLimiteItens() int
+        +getDiasEmprestimo() int
+    }
+
+    class Usuario {
+        -String id
+        -String nome
+        -TipoUsuario tipo
+        -List~ItemAcervo~ itensEmMaos
+        +podePegarMais() boolean
+    }
+
+    class Emprestimo {
+        -ItemAcervo item
+        -Usuario usuario
+        -LocalDate dataRetirada
+        -LocalDate dataPrevista
+        -LocalDate dataDevolucao
+        +calcularMulta() double
+    }
+
+    class BibliotecaService {
+        -Map~String, ItemAcervo~ acervoPorCodigo
+        -List~Usuario~ usuarios
+        -List~Emprestimo~ emprestimos
+        +emprestar(String codigoItem, String idUsuario) Emprestimo
+        +devolver(String codigoItem) double
+    }
+
+    Emprestavel <|.. ItemAcervo
+    ItemAcervo <|-- Livro
+    ItemAcervo <|-- Revista
+    ItemAcervo <|-- ObraDeReferencia
+    Usuario --> TipoUsuario
+    Usuario o-- ItemAcervo
+    Emprestimo --> ItemAcervo
+    Emprestimo --> Usuario
+    BibliotecaService --> ItemAcervo
+    BibliotecaService --> Usuario
+    BibliotecaService --> Emprestimo

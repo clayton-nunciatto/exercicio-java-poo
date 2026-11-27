@@ -1,0 +1,8 @@
+==========================================
+        RELATÓRIO CONSOLIDADO DE VENDAS
+==========================================
+Total de vendas válidas : 4
+Total geral             : R$ 843,60
+Média por venda         : R$ 210,90
+Produto mais vendido    : Lubrificante Sintético 5W30 (9 unidades)
+==========================================

@@ -1,0 +1,19 @@
+==============================================
+        ESTATÍSTICAS DE VENDAS (STREAMS)
+==============================================
+Faturamento total : R$ 1191,00
+Ticket médio      : R$ 238,20
+
+Faturamento por categoria:
+  - Acessórios      : R$ 333,00
+  - Aditivos        : R$ 336,00
+  - Lubrificantes   : R$ 522,00
+
+Top 3 produtos mais vendidos:
+  - Lubrificante Sintético 5W30 (P01) - 9 un.
+  - Aditivo Combustível (P02) - 8 un.
+  - Aromatizante Gel (P05) - 6 un.
+
+Produtos que nunca venderam:
+  - Cera Líquida (P04)
+==============================================

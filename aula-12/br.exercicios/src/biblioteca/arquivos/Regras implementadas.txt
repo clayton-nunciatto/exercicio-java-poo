@@ -1,0 +1,9 @@
+Cada perfil de usuário (ALUNO, PROFESSOR, VISITANTE) define limite de itens simultâneos e prazo em dias.
+
+Itens emprestados não podem ser emprestados novamente até a devolução.
+
+ObraDeReferencia não permite empréstimo (UnsupportedOperationException).
+
+Atrasos na devolução geram multa de R$ 1,00 por dia.
+
+Toda entrada inválida ou violação de regra é tratada com mensagens amigáveis sem encerrar o programa abruptamente.
